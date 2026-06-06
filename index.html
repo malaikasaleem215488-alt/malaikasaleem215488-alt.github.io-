@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malaika Saleem | ZEVIQ</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <!-- Spline 3D Integration at full opacity -->
+        <script type="module" src="https://unpkg.com/@splinetool/viewer@latest/build/spline-viewer.js"></script>
+        <spline-viewer class="spline-bg" url="https://prod.spline.design/JOdkUWqAH6AsQzQx/scene.splinecode"></spline-viewer>
+        
+        <!-- Canvas for floating particles -->
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- Technical Grid Overlay -->
+    <div class="tech-grid-overlay"></div>
+
+    <!-- Header -->
+    <header class="top-nav">
+        <div class="nav-left">
+            <span>MALAIKA SALEEM</span><br>
+            <span class="muted">GLOBAL REACH</span>
+        </div>
+        <div class="nav-center">
+            <span>ZEVIQ Agency</span><span class="badge">26</span>
+        </div>
+        <div class="nav-right">
+            <a href="#about" class="nav-link">ABOUT</a>
+            <a href="#contact" class="btn-ticket">LET'S CONNECT &rarr;</a>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <!-- Frame Layout -->
+        <div class="frame-layout">
+            
+            <div class="frame-left">
+                <div class="metadata-block sticky-meta">
+                    JOIN THE ZEVIQ<br>COMMUNITY<br><br>
+                    DESIGNING BRANDS<br>THAT THE WORLD<br>REMEMBERS
+                </div>
+            </div>
+
+            <div class="frame-center">
+                
+                <!-- HERO SECTION -->
+                <div class="corner-box" id="hero">
+                    <div class="corner tl"></div>
+                    <div class="corner tr"></div>
+                    <div class="corner bl"></div>
+                    <div class="corner br"></div>
+                    
+                    <div class="hero-content">
+                        <h1>Malaika Saleem</h1>
+                        <h2 class="mono-subtitle">Graphic Designer & Brand Identity Specialist</h2>
+                        <p class="large-text mt-4">Designing Brands That The World Remembers</p>
+                        <p class="mono-text">I craft powerful visual identities, modern websites, and immersive 3D experiences that make brands unforgettable.</p>
+                        
+                        <div class="hero-buttons mt-4">
+                            <a href="#services" class="btn-ticket">VIEW MY WORK</a>
+                            <a href="#contact" class="btn-ticket outline">LET'S WORK TOGETHER</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STATS SECTION -->
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label mono-tag">GLOBAL CLIENTS SERVED</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label mono-tag">PROJECTS COMPLETED</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label mono-tag">YEARS EXPERIENCE</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">1</span>
+                        <span class="stat-label mono-tag">AGENCY FOUNDED (ZEVIQ)</span>
+                    </div>
+                </div>
+
+                <!-- ABOUT SECTION -->
+                <div class="content-box about-box" id="about">
+                    <div class="box-header">
+                        <span class="mono-tag">01 // WHO AM I?</span>
+                    </div>
+                    <div class="box-body">
+                        <p class="mono-text">
+                            I'm Malaika Saleem — a Computer Engineering student by education, and a passionate Graphic Designer & Brand Identity Specialist by profession. I founded ZEVIQ Agency to help businesses and brands across the globe build powerful, strategic, and visually stunning identities.<br><br>
+                            With 50+ global clients served and hundreds of projects delivered, I bring a unique combination of technical thinking and creative excellence to every project I take on. My work spans brand identity design, logo creation, web design, 3D visual elements, social media design, packaging, and complete brand strategy.<br><br>
+                            What sets me apart? I don't just make things look good — I make them work. Every design I create is backed by strategy, purpose, and a deep understanding of what makes a brand truly stand out.<br><br>
+                            When I'm not designing, I'm studying Computer Engineering — which gives me a technical edge that most designers don't have. I understand how things are built, and that makes my designs smarter.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- SERVICES SECTION -->
+                <div class="content-box services-box" id="services">
+                    <div class="box-header">
+                        <span class="mono-tag">02 // WHAT I OFFER</span>
+                    </div>
+                    <div class="box-body">
+                        <div class="services-grid">
+                            
+                            <div class="service-card">
+                                <h3 class="service-name">Brand Identity Design</h3>
+                                <p class="service-desc mono-text">Your brand is more than just a logo — it's a complete visual language. I create full brand identity systems including logo design, color palettes, typography selection, brand guidelines, and visual strategy.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: Logo Design · Color System · Typography · Brand Guidelines · Visual Identity Kit</div>
+                            </div>
+
+                            <div class="service-card">
+                                <h3 class="service-name">Logo Design</h3>
+                                <p class="service-desc mono-text">A great logo is the foundation of a strong brand. I design custom logos that are timeless, versatile, and strategically crafted to represent your brand's personality and values.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: Primary Logo · Alternate Versions · Black & White Variants · Full Source Files</div>
+                            </div>
+
+                            <div class="service-card">
+                                <h3 class="service-name">Social Media Design</h3>
+                                <p class="service-desc mono-text">Consistent, scroll-stopping social media content that keeps your audience engaged. I design posts, stories, reels covers, highlight icons, and full social media template kits.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: Post Templates · Story Templates · Highlight Icons · Content Kits</div>
+                            </div>
+
+                            <div class="service-card">
+                                <h3 class="service-name">Print & Marketing Design</h3>
+                                <p class="service-desc mono-text">From business cards to full-scale marketing materials — I design print-ready assets that represent your brand professionally in the physical world.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: Business Cards · Flyers · Brochures · Banners · Posters · Letterheads</div>
+                            </div>
+
+                            <div class="service-card">
+                                <h3 class="service-name">Packaging Design</h3>
+                                <p class="service-desc mono-text">First impressions happen at the shelf — or the screen. I design product packaging that attracts attention, communicates value, and converts browsers into buyers.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: Product Labels · Box Packaging · Pouch Design · Full Packaging System</div>
+                            </div>
+
+                            <div class="service-card">
+                                <h3 class="service-name">Web Design</h3>
+                                <p class="service-desc mono-text">Modern, responsive websites that look stunning and perform beautifully. I design custom websites with clean layouts, strong UI/UX principles, and immersive 3D elements.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: Custom Layout · Responsive Design · UI/UX · Landing Pages · E-Commerce · Portfolio Sites</div>
+                            </div>
+
+                            <div class="service-card">
+                                <h3 class="service-name highlighted">3D Visual Design</h3>
+                                <p class="service-desc mono-text">Take your brand to the next level with immersive 3D visuals. I create 3D logo animations, product visualizations, 3D website elements, and interactive 3D experiences.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: 3D Logo Animation · Product Visualization · 3D Website Elements · Motion Graphics</div>
+                            </div>
+
+                            <div class="service-card">
+                                <h3 class="service-name">Brand Strategy</h3>
+                                <p class="service-desc mono-text">Great design without strategy is just decoration. I help brands define their visual direction, positioning, and identity — ensuring every design decision is intentional.</p>
+                                <div class="service-includes mono-tag mt-2">Includes: Brand Audit · Visual Positioning · Brand Voice · Style Guide · Creative Direction</div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SKILLS SECTION -->
+                <div class="content-box skills-box" id="skills">
+                    <div class="box-header">
+                        <span class="mono-tag">03 // TOOLS & SKILLS</span>
+                    </div>
+                    <div class="box-body">
+                        <h3 class="mb-2">Tools I Work With</h3>
+                        <p class="mono-text mb-4">Adobe Illustrator · Adobe Photoshop · Adobe InDesign · Canva Pro · Figma · Spline (3D) · Blender · Adobe After Effects · CorelDRAW</p>
+                        
+                        <h3 class="mb-2 mt-4">Design Skills</h3>
+                        <div class="grid-list">
+                            <span class="grid-item">BRAND IDENTITY</span>
+                            <span class="grid-item">LOGO DESIGN</span>
+                            <span class="grid-item">TYPOGRAPHY</span>
+                            <span class="grid-item">COLOR THEORY</span>
+                            <span class="grid-item">UI/UX DESIGN</span>
+                            <span class="grid-item">PACKAGING</span>
+                            <span class="grid-item">SOCIAL MEDIA</span>
+                            <span class="grid-item highlighted">3D DESIGN</span>
+                            <span class="grid-item">WEB DESIGN</span>
+                            <span class="grid-item">CREATIVE DIRECTION</span>
+                            <span class="grid-item">VISUAL IDENTITY</span>
+                            <span class="grid-item">BRAND STRATEGY</span>
+                            <span class="grid-item">PRINT DESIGN</span>
+                            <span class="grid-item">MOTION GRAPHICS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TESTIMONIALS SECTION -->
+                <div class="content-box testimonials-box" id="testimonials">
+                    <div class="box-header">
+                        <span class="mono-tag">04 // WHAT CLIENTS SAY</span>
+                    </div>
+                    <div class="box-body">
+                        <div class="testimonial-grid">
+                            
+                            <div class="testimonial-card">
+                                <p class="mono-text">"Malaika completely transformed our brand. The logo and identity system she designed is exactly what we envisioned — professional, modern, and memorable. Highly recommended!"</p>
+                                <div class="client-info mt-2">
+                                    <span class="client-name">Ahmed Khan</span>
+                                    <span class="client-title mono-tag">Startup Founder · UAE</span>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card">
+                                <p class="mono-text">"Working with ZEVIQ was the best decision for our brand. Malaika understood our vision perfectly and delivered a stunning brand identity that our customers absolutely love."</p>
+                                <div class="client-info mt-2">
+                                    <span class="client-name">Sara Rauf</span>
+                                    <span class="client-title mono-tag">E-Commerce Owner · Pakistan</span>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card">
+                                <p class="mono-text">"Exceptional design work — fast, creative, and professional. Malaika delivered a complete brand package that exceeded our expectations. We will definitely work with her again."</p>
+                                <div class="client-info mt-2">
+                                    <span class="client-name">Michael J.</span>
+                                    <span class="client-title mono-tag">Marketing Agency · UK</span>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card">
+                                <p class="mono-text">"Our packaging design and brand identity look absolutely amazing. Malaika has a great eye for detail and truly understands what makes a brand stand out. 10/10 experience!"</p>
+                                <div class="client-info mt-2">
+                                    <span class="client-name">Fatima Al-Mansoori</span>
+                                    <span class="client-title mono-tag">Business Owner · Qatar</span>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card">
+                                <p class="mono-text">"ZEVIQ built our entire visual presence — logo, website, social media templates. Everything is cohesive, modern, and exactly on-brand. Malaika is a true professional."</p>
+                                <div class="client-info mt-2">
+                                    <span class="client-name">Raza Hussain</span>
+                                    <span class="client-title mono-tag">Tech Startup · Canada</span>
+                                </div>
+                            </div>
+
+                            <div class="testimonial-card">
+                                <p class="mono-text">"The brand identity Malaika created for our fashion label is breathtaking. She captured our aesthetic perfectly and delivered every asset on time. A long-term partner for sure."</p>
+                                <div class="client-info mt-2">
+                                    <span class="client-name">Nadia Bergmann</span>
+                                    <span class="client-title mono-tag">Fashion Brand · Germany</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ZEVIQ AGENCY SECTION -->
+                <div class="content-box agency-box" id="agency">
+                    <div class="box-header">
+                        <span class="mono-tag">05 // ABOUT ZEVIQ AGENCY</span>
+                    </div>
+                    <div class="box-body">
+                        <p class="mono-text mb-4">
+                            ZEVIQ is a creative design agency founded by Malaika Saleem — built on the belief that great design changes businesses. We work with startups, growing businesses, and established brands across the globe to deliver complete brand and digital design solutions.<br><br>
+                            From brand identity and logo design to web design and 3D visual experiences — we don't just design, we build powerful digital identities that make our clients unforgettable.
+                        </p>
+                        <h3 class="mt-4 mb-2">Our Promise:</h3>
+                        <p class="large-text">Strategy-driven design. Creative excellence. Real results.</p>
+                        <div class="mono-tag mt-4 text-center" style="border-top: 1px dashed var(--border-color); padding-top: 20px;">
+                            Graphic Design · Brand Identity · Web Design · 3D Design · Logo Design · Brand Strategy
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTACT SECTION -->
+                <div class="content-box contact-box" id="contact">
+                    <div class="box-header">
+                        <span class="mono-tag">06 // INITIATE CONTACT</span>
+                    </div>
+                    <div class="box-body text-center">
+                        <h2>Let's Create Something Extraordinary</h2>
+                        <p class="mono-text mt-2 mb-4">Have a project in mind? Ready to level up your brand? Your dream brand identity or website is just one message away.</p>
+                        
+                        <div class="contact-grid mt-4 mb-4">
+                            <div class="contact-item">
+                                <span class="mono-tag">EMAIL</span>
+                                <span>zeviq215488@gmail.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="mono-tag">FOUNDER</span>
+                                <span>Malaika Saleem</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="mono-tag">AGENCY</span>
+                                <span>ZEVIQ</span>
+                            </div>
+                        </div>
+
+                        <p class="mono-text mt-4 mb-4">Your brand deserves the best — and we're here to deliver exactly that. Let's talk about your project today.</p>
+
+                        <a href="mailto:zeviq215488@gmail.com" class="btn-massive mt-4">CONTACT US NOW &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- FOOTER -->
+                <footer class="footer-box text-center mt-4 mb-4">
+                    <p class="mono-tag">© 2025 Malaika Saleem · ZEVIQ Agency · All Rights Reserved</p>
+                    <p class="mono-tag muted mt-2">Graphic Design · Brand Identity · Web Design · 3D Design</p>
+                </footer>
+
+            </div>
+
+            <div class="frame-right">
+                <div class="metadata-block right-align sticky-meta">
+                    AVAILABILITY:<br>OPEN FOR PROJECTS<br>
+                    <br>
+                    LOCAL TIME: <span id="time-display">--:--</span><br>
+                    <br>
+                    SYSTEM: ONLINE
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
